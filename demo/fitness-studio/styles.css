@@ -296,7 +296,7 @@ p { margin: 0 0 1em; }
 .eyebrow {
   font-family: var(--font-label);
   text-transform: uppercase;
-  letter-spacing: 0.3em;
+  letter-spacing: 0.14em;
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--accent-light);
@@ -578,7 +578,7 @@ p { margin: 0 0 1em; }
 .price-card:hover {
   transform: translateY(-6px);
   border-color: var(--accent);
-  box-shadow: 0 18px 40px -20px rgba(255,31,61,0.45);
+  box-shadow: 0 18px 40px -20px rgba(0,0,0,0.55);
 }
 .price-card--featured {
   border-color: var(--accent);
