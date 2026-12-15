@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redline Athletic: Boutique Strength &amp; Conditioning Studio</title>
+<meta name="description" content="Redline Athletic is a boutique fitness studio offering HIIT, strength, boxing, spin and yoga classes plus one-on-one personal training. Book a free trial class today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="logo">RED<span class="logo-accent">LINE</span><span class="logo-sub">ATHLETIC</span></a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul id="nav-list">
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </nav>
+
+    <a href="#join" class="btn btn-accent btn-small header-cta">Free Trial</a>
+
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+    <ul>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#join" class="btn btn-accent btn-small">Free Trial</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1920&q=80"
+           alt="Muscular man covered in chalk dust gripping a loaded barbell overhead inside a gym, mid-lift."
+           loading="eager">
+      <div class="hero-overlay" aria-hidden="true"></div>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">Boutique Strength &amp; Conditioning Studio</p>
+      <h1 class="display-xl">FIND YOUR<br><span class="text-accent">REDLINE.</span></h1>
+      <p class="hero-sub">HIIT, strength, boxing, spin and yoga, coached by people who actually track your progress. One free trial class, zero pressure.</p>
+      <div class="hero-actions">
+        <a href="#join" class="btn btn-accent btn-large">Book a Free Trial Class</a>
+        <a href="#schedule" class="btn btn-outline btn-large">View the Schedule</a>
+      </div>
+    </div>
+    <div class="angle-cut angle-cut--bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section section--alt skew-both" id="schedule" aria-labelledby="schedule-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Weekly Lineup</p>
+      <h2 class="display-lg" id="schedule-heading">CLASS SCHEDULE</h2>
+      <p class="section-sub">Seven days a week, four coaches, zero filler. Pick a day, pick a class.</p>
+
+      <div class="schedule-wrap">
+        <div class="schedule-tabs" role="tablist" aria-label="Day of the week" id="day-tabs"></div>
+        <div class="schedule-panels" id="day-panels"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASS TYPES / ACTION PHOTOGRAPHY -->
+  <section class="section" aria-labelledby="classes-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">What We Run</p>
+      <h2 class="display-lg" id="classes-heading">EVERY CLASS, ONE INTENSITY</h2>
+      <div class="class-grid">
+        <figure class="class-card">
+          <img src="https://images.unsplash.com/photo-1731325632687-51e90609e700?auto=format&fit=crop&w=900&q=80"
+               alt="A group of people doing push-ups together on the gym floor during a HIIT class." loading="lazy">
+          <figcaption><span class="class-tag">HIIT</span><h3>HIIT Blast</h3><p>45-minute full-body burn with your heart rate as the scoreboard.</p></figcaption>
+        </figure>
+        <figure class="class-card">
+          <img src="https://images.unsplash.com/photo-1513351888586-753fe7575b0e?auto=format&fit=crop&w=900&q=80"
+               alt="A man in a gray t-shirt lifting a gray and yellow barbell in the gym." loading="lazy">
+          <figcaption><span class="class-tag">Strength</span><h3>Strength Lab</h3><p>Barbell fundamentals and progressive overload, coached rep by rep.</p></figcaption>
+        </figure>
+        <figure class="class-card">
+          <img src="https://images.unsplash.com/photo-1677741447985-da1d90c00742?auto=format&fit=crop&w=900&q=80"
+               alt="A group of women doing a yoga pose together in a bright studio room." loading="lazy">
+          <figcaption><span class="class-tag">Yoga</span><h3>Power &amp; Vinyasa Yoga</h3><p>Mobility, breath, and the recovery your joints have been asking for.</p></figcaption>
+        </figure>
+        <figure class="class-card">
+          <img src="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?auto=format&fit=crop&w=900&q=80"
+               alt="Modern gym interior with rows of cardio and treadmill equipment under dramatic overhead lighting." loading="lazy">
+          <figcaption><span class="class-tag">Spin</span><h3>Spin Burn</h3><p>Lights down, playlist up, cadence coached the whole way through.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="section section--alt skew-both" id="trainers" aria-labelledby="trainers-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Your Coaches</p>
+      <h2 class="display-lg" id="trainers-heading">MEET THE TEAM</h2>
+      <div class="trainer-grid">
+
+        <article class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1734668489582-52ad40df8fc7?auto=format&fit=crop&w=700&q=80"
+                 alt="Mace Carter, strength and conditioning coach, standing confidently in the gym beside a row of treadmills." loading="lazy">
+          </div>
+          <h3>Mace Carter</h3>
+          <p class="trainer-role">Strength &amp; Conditioning</p>
+          <p class="trainer-bio">Former competitive powerlifter turned coach. Mace builds programs around progressive overload and technique that holds up under heavy weight.</p>
+          <p class="trainer-certs">CSCS &middot; USAW Level 1</p>
+        </article>
+
+        <article class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1758875570185-eaed16371474?auto=format&fit=crop&w=700&q=80"
+                 alt="Jordan Ellis spotting a client as he does a push-up during a personal training session." loading="lazy">
+          </div>
+          <h3>Jordan Ellis</h3>
+          <p class="trainer-role">Personal Training &amp; Mobility</p>
+          <p class="trainer-bio">Jordan specializes in one-on-one programming, injury prevention and mobility, spotting every rep so you can push safely.</p>
+          <p class="trainer-certs">NASM-CPT &middot; Corrective Exercise Specialist</p>
+        </article>
+
+        <article class="trainer-card">
+          <div class="trainer-photo">
+            <img src="https://images.unsplash.com/photo-1671856129092-ef4f4c412186?auto=format&fit=crop&w=700&q=80"
+                 alt="Nina Okafor wearing a black top and red boxing gloves, ready to train." loading="lazy">
+          </div>
+          <h3>Nina Okafor</h3>
+          <p class="trainer-role">Boxing &amp; HIIT Coach</p>
+          <p class="trainer-bio">Nina brings competitive boxing experience to the floor: fast-paced, technical, and built to torch calories.</p>
+          <p class="trainer-certs">USA Boxing Coach &middot; HIIT Specialist</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP / PRICING -->
+  <section class="section" id="membership" aria-labelledby="membership-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Membership</p>
+      <h2 class="display-lg" id="membership-heading">PICK YOUR TIER</h2>
+      <p class="section-sub">Every tier includes full locker-room and shower access. Switch, pause or cancel anytime.</p>
+
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <span id="billing-monthly-label" class="billing-label">Monthly</span>
+        <button type="button"
+                class="switch"
+                id="billing-switch"
+                role="switch"
+                aria-checked="false"
+                aria-labelledby="billing-monthly-label billing-annual-label">
+          <span class="switch-knob" aria-hidden="true"></span>
+        </button>
+        <span id="billing-annual-label" class="billing-label">Annual <span class="save-badge">Save ~20%</span></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <article class="price-card" data-tier="pulse">
+          <h3>Pulse</h3>
+          <p class="price"><span class="price-amount" data-monthly="49" data-annual="39">$49</span><span class="price-period">/mo</span></p>
+          <p class="price-note" data-note></p>
+          <ul class="feature-list">
+            <li>Open gym access during staff hours</li>
+            <li>2 group classes per week</li>
+            <li>Locker &amp; towel service</li>
+            <li>Free fitness assessment</li>
+          </ul>
+          <a href="#join" class="btn btn-outline btn-full">Choose Pulse</a>
+        </article>
+
+        <article class="price-card price-card--featured" data-tier="drive">
+          <p class="featured-badge">Most Popular</p>
+          <h3>Drive</h3>
+          <p class="price"><span class="price-amount" data-monthly="89" data-annual="71">$89</span><span class="price-period">/mo</span></p>
+          <p class="price-note" data-note></p>
+          <ul class="feature-list">
+            <li>Unlimited group classes</li>
+            <li>1 personal training session / month</li>
+            <li>2 guest passes / month</li>
+            <li>Nutrition starter guide</li>
+            <li>Priority class booking</li>
+          </ul>
+          <a href="#join" class="btn btn-accent btn-full">Choose Drive</a>
+        </article>
+
+        <article class="price-card" data-tier="apex">
+          <h3>Apex</h3>
+          <p class="price"><span class="price-amount" data-monthly="149" data-annual="119">$149</span><span class="price-period">/mo</span></p>
+          <p class="price-note" data-note></p>
+          <ul class="feature-list">
+            <li>Unlimited group classes</li>
+            <li>4 personal training sessions / month</li>
+            <li>Recovery suite (sauna &amp; ice bath)</li>
+            <li>Custom program design</li>
+            <li>Dedicated coach check-ins</li>
+          </ul>
+          <a href="#join" class="btn btn-outline btn-full">Choose Apex</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS GALLERY -->
+  <section class="section section--alt skew-both" id="results" aria-labelledby="results-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Inside The Studio</p>
+      <h2 class="display-lg" id="results-heading">RESULTS IN MOTION</h2>
+      <p class="section-sub">A look at the floor on any given day. Click a photo to see it full size.</p>
+
+      <ul class="gallery-grid" id="gallery-grid">
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1731325632687-51e90609e700?auto=format&fit=crop&w=1600&q=80" data-alt="A group of people doing push-ups together on the gym floor during a HIIT class.">
+          <img src="https://images.unsplash.com/photo-1731325632687-51e90609e700?auto=format&fit=crop&w=500&q=80" alt="A group of people doing push-ups together on the gym floor during a HIIT class." loading="lazy">
+        </button></li>
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1534368959876-26bf04f2c947?auto=format&fit=crop&w=1600&q=80" data-alt="Grayscale photo of a man carrying a heavy barbell across the gym floor.">
+          <img src="https://images.unsplash.com/photo-1534368959876-26bf04f2c947?auto=format&fit=crop&w=500&q=80" alt="Grayscale photo of a man carrying a heavy barbell across the gym floor." loading="lazy">
+        </button></li>
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1671856129092-ef4f4c412186?auto=format&fit=crop&w=1600&q=80" data-alt="A woman in a black top wearing red boxing gloves.">
+          <img src="https://images.unsplash.com/photo-1671856129092-ef4f4c412186?auto=format&fit=crop&w=500&q=80" alt="A woman in a black top wearing red boxing gloves." loading="lazy">
+        </button></li>
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1677741447985-da1d90c00742?auto=format&fit=crop&w=1600&q=80" data-alt="A group of women doing a yoga pose together in a bright studio room.">
+          <img src="https://images.unsplash.com/photo-1677741447985-da1d90c00742?auto=format&fit=crop&w=500&q=80" alt="A group of women doing a yoga pose together in a bright studio room." loading="lazy">
+        </button></li>
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1656774950529-44a6153521ee?auto=format&fit=crop&w=1600&q=80" data-alt="A man lifting weights in the gym.">
+          <img src="https://images.unsplash.com/photo-1656774950529-44a6153521ee?auto=format&fit=crop&w=500&q=80" alt="A man lifting weights in the gym." loading="lazy">
+        </button></li>
+        <li><button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?auto=format&fit=crop&w=1600&q=80" data-alt="Modern gym interior with rows of cardio and treadmill equipment under dramatic lighting.">
+          <img src="https://images.unsplash.com/photo-1775993167276-743bbcde77e1?auto=format&fit=crop&w=500&q=80" alt="Modern gym interior with rows of cardio and treadmill equipment under dramatic lighting." loading="lazy">
+        </button></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews" aria-labelledby="reviews-heading">
+    <div class="container">
+      <p class="eyebrow eyebrow--center">Member Reviews</p>
+      <h2 class="display-lg" id="reviews-heading">THEY SHOWED UP. IT WORKED.</h2>
+
+      <div class="reviews-grid">
+        <blockquote class="review-card">
+          <p class="stars" aria-hidden="true">★★★★★</p>
+          <span class="sr-only">Rated 5 out of 5 stars.</span>
+          <p>I've tried every gym in the city. Redline is the first one that actually got me consistent: the coaches know my name and my numbers.</p>
+          <cite>Priya S. <span>&middot; member since 2023</span></cite>
+        </blockquote>
+        <blockquote class="review-card">
+          <p class="stars" aria-hidden="true">★★★★★</p>
+          <span class="sr-only">Rated 5 out of 5 stars.</span>
+          <p>&ldquo;Jordan rebuilt my squat from scratch after a knee injury. Six months later I'm lifting heavier than before I got hurt.&rdquo;</p>
+          <cite>Daniel K. <span>&middot; member since 2022</span></cite>
+        </blockquote>
+        <blockquote class="review-card">
+          <p class="stars" aria-hidden="true">★★★★★</p>
+          <span class="sr-only">Rated 5 out of 5 stars.</span>
+          <p>&ldquo;The 6am HIIT Blast class is brutal in the best way. I'm in and out in 45 minutes and set for the whole day.&rdquo;</p>
+          <cite>Teo M. <span>&middot; member since 2024</span></cite>
+        </blockquote>
+        <blockquote class="review-card">
+          <p class="stars" aria-hidden="true">★★★★★</p>
+          <span class="sr-only">Rated 5 out of 5 stars.</span>
+          <p>Nina's boxing conditioning class is the best cardio I've ever done, and I used to run marathons.</p>
+          <cite>Harper L. <span>&middot; member since 2023</span></cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRIAL SIGNUP -->
+  <section class="section section--alt skew-both" id="join" aria-labelledby="join-heading">
+    <div class="container container--narrow">
+      <p class="eyebrow eyebrow--center">Free Trial Class</p>
+      <h2 class="display-lg" id="join-heading">YOUR FIRST CLASS IS ON US</h2>
+      <p class="section-sub">Tell us a bit about you and we'll lock in your trial slot. No payment, no commitment.</p>
+
+      <form id="trial-form" novalidate>
+        <div class="field">
+          <label for="trial-name">Full name</label>
+          <input type="text" id="trial-name" name="name" autocomplete="name" aria-describedby="trial-name-error" aria-invalid="false">
+          <p class="field-error" id="trial-name-error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="trial-email">Email address</label>
+          <input type="email" id="trial-email" name="email" autocomplete="email" aria-describedby="trial-email-error" aria-invalid="false">
+          <p class="field-error" id="trial-email-error" role="alert"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="trial-class">Preferred class</label>
+            <select id="trial-class" name="preferredClass" aria-describedby="trial-class-error" aria-invalid="false">
+              <option value="">Select a class&hellip;</option>
+              <option value="HIIT Blast">HIIT Blast</option>
+              <option value="Strength Lab">Strength Lab</option>
+              <option value="Power & Vinyasa Yoga">Power &amp; Vinyasa Yoga</option>
+              <option value="Spin Burn">Spin Burn</option>
+              <option value="Boxing Conditioning">Boxing Conditioning</option>
+            </select>
+            <p class="field-error" id="trial-class-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="trial-time">Preferred time</label>
+            <select id="trial-time" name="preferredTime" aria-describedby="trial-time-error" aria-invalid="false">
+              <option value="">Select a time&hellip;</option>
+              <option value="Early morning (6–8am)">Early morning (6–8am)</option>
+              <option value="Midday (11am–1pm)">Midday (11am&ndash;1pm)</option>
+              <option value="Evening (5–7:30pm)">Evening (5&ndash;7:30pm)</option>
+            </select>
+            <p class="field-error" id="trial-time-error" role="alert"></p>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-large btn-full">Book My Free Trial</button>
+      </form>
+
+      <div class="success-panel" id="trial-success" hidden tabindex="-1">
+        <p class="success-check" aria-hidden="true">&#10003;</p>
+        <h3>You're booked for your trial class!</h3>
+        <p id="trial-success-detail"></p>
+        <p class="success-note">A confirmation has been sent to your email. Bring water, a towel, and five minutes early for check-in.</p>
+        <button type="button" class="btn btn-outline" id="trial-reset">Book another trial</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <p class="logo logo--footer">RED<span class="logo-accent">LINE</span><span class="logo-sub">ATHLETIC</span></p>
+      <p>Train like you mean it.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <address>
+        1200 Iron District Way, Suite 4<br>
+        Rivermark, CA 94000
+      </address>
+      <p>Mon&ndash;Fri: 5:00am&ndash;10:00pm<br>Sat&ndash;Sun: 7:00am&ndash;6:00pm</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p><a href="tel:+15550101199">(555) 010-1199</a></p>
+      <p><a href="mailto:train@redlineathletic.example">train@redlineathletic.example</a></p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <ul class="social-list">
+        <li><a href="#" aria-label="Redline Athletic on Instagram">Instagram</a></li>
+        <li><a href="#" aria-label="Redline Athletic on TikTok">TikTok</a></li>
+        <li><a href="#" aria-label="Redline Athletic on YouTube">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; 2026 Redline Athletic. All rights reserved.</p>
+    <p class="footer-fineprint">Fictional business built as a front-end design demo. Photography via Unsplash.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

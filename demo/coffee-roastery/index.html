@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember Roasting Co.: Specialty Coffee Roastery &amp; Café</title>
+<meta name="description" content="Ember Roasting Co. is a small-batch specialty coffee roastery and café. Order ahead, explore our menu, meet our beans, and join the Roast Club.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span class="brand-text">Ember Roasting Co.</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="nav-toggle-bar" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#beans">Our Beans</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#roast-club">Roast Club</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a class="nav-cta" href="#order">Order Ahead</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1741265805852-32186a6d0dd3?auto=format&fit=crop&w=1920&q=80"
+           alt="Cozy café interior with warm wooden chairs, round tables, and a welcoming bar lit by pendant lights"
+           loading="eager">
+      <div class="hero-scrim" aria-hidden="true"></div>
+    </div>
+    <div class="wrap hero-content">
+      <p class="eyebrow">Small-batch &middot; Direct trade &middot; Roasted weekly</p>
+      <h1>Coffee roasted with <span class="script">care</span>, poured with heart.</h1>
+      <p class="hero-sub">We roast in ten-kilo batches, rest every bag for 48 hours, and pull every shot like it's the only one we'll make today. Come sit with us, or let us have your order ready when you walk in.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#order">Order Ahead</a>
+        <a class="btn btn-ghost" href="#menu">See the Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu" aria-labelledby="menu-heading">
+    <div class="wrap">
+      <p class="eyebrow center">What we're pouring</p>
+      <h2 id="menu-heading">The Menu</h2>
+
+      <div class="tabs" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Menu categories">
+          <button type="button" role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" class="tab-btn is-active" data-tab="coffee">
+            Coffee
+          </button>
+          <button type="button" role="tab" id="tab-food" aria-controls="panel-food" aria-selected="false" tabindex="-1" class="tab-btn" data-tab="food">
+            Food
+          </button>
+        </div>
+
+        <div class="tab-panel" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee" tabindex="0">
+          <figure class="menu-photo">
+            <img src="https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?auto=format&fit=crop&w=900&q=80"
+                 alt="Close-up macro shot of latte art, a rosetta pattern poured into a brown ceramic cup"
+                 loading="lazy">
+          </figure>
+          <ul class="menu-list">
+            <li><div class="menu-row"><h3>Drip Coffee</h3><span class="menu-price">$3.25 / $3.75</span></div><p>Our rotating single origin, batch-brewed every 20 minutes. 12oz / 16oz.</p></li>
+            <li><div class="menu-row"><h3>Pour Over</h3><span class="menu-price">$5.50</span></div><p>Hand-poured to order, one cup at a time. Ask what's on the bar today.</p></li>
+            <li><div class="menu-row"><h3>Espresso</h3><span class="menu-price">$3.50</span></div><p>Double shot, pulled fresh. Add a splash of oat milk for $0.60.</p></li>
+            <li><div class="menu-row"><h3>Cappuccino</h3><span class="menu-price">$4.50</span></div><p>Equal parts espresso, steamed milk, and microfoam.</p></li>
+            <li><div class="menu-row"><h3>Latte</h3><span class="menu-price">$4.75</span></div><p>Espresso and steamed milk. Honey, maple, or cinnamon syrup, $0.50.</p></li>
+            <li><div class="menu-row"><h3>Cortado</h3><span class="menu-price">$4.25</span></div><p>Equal parts espresso and warm milk, no foam.</p></li>
+            <li><div class="menu-row"><h3>Cold Brew</h3><span class="menu-price">$4.50</span></div><p>Steeped 16 hours, served over ice.</p></li>
+            <li><div class="menu-row"><h3>Mocha</h3><span class="menu-price">$5.00</span></div><p>Espresso, steamed milk, and house dark-chocolate sauce.</p></li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" id="panel-food" role="tabpanel" aria-labelledby="tab-food" tabindex="0" hidden>
+          <figure class="menu-photo">
+            <img src="https://images.unsplash.com/photo-1702090888946-d330cd452f5e?auto=format&fit=crop&w=900&q=80"
+                 alt="A flaky butter croissant resting on a plate beside a small jar of honey"
+                 loading="lazy">
+          </figure>
+          <ul class="menu-list">
+            <li><div class="menu-row"><h3>Butter Croissant</h3><span class="menu-price">$3.75</span></div><p>Baked daily, laminated by hand, 48 layers.</p></li>
+            <li><div class="menu-row"><h3>Almond Croissant</h3><span class="menu-price">$4.50</span></div><p>Double-baked, filled and topped with almond cream.</p></li>
+            <li><div class="menu-row"><h3>Cinnamon Morning Bun</h3><span class="menu-price">$4.25</span></div><p>Laminated dough, brown sugar, Ceylon cinnamon.</p></li>
+            <li><div class="menu-row"><h3>Avocado Toast</h3><span class="menu-price">$8.50</span></div><p>Sourdough, lemon, chili flake, flaky salt.</p></li>
+            <li><div class="menu-row"><h3>Seasonal Quiche</h3><span class="menu-price">$7.75</span></div><p>Changes with the season and whatever looked good at market.</p></li>
+            <li><div class="menu-row"><h3>Granola &amp; Yogurt Bowl</h3><span class="menu-price">$6.50</span></div><p>House granola, seasonal fruit, local honey.</p></li>
+            <li><div class="menu-row"><h3>Banana Walnut Loaf</h3><span class="menu-price">$3.95</span></div><p>Sliced thick, toasted on request.</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR BEANS / ROASTING STORY -->
+  <section class="section section-alt" id="beans" aria-labelledby="beans-heading">
+    <div class="wrap beans-grid">
+      <div class="beans-copy">
+        <p class="eyebrow">Origin to cup</p>
+        <h2 id="beans-heading">Our Beans &amp; the Roasting Story</h2>
+        <p>Every bag starts on a farm we can name. We buy direct from small producers in Yirgacheffe, Ethiopia; Huila, Colombia; and Antigua, Guatemala &mdash; paying well above fair-trade minimums so the people growing the coffee can keep growing it.</p>
+        <p>Beans arrive green and rest in burlap in our back room until it's their turn in the drum. We roast in small ten-kilogram batches on a vintage cast-iron roaster, tracking temperature by hand and by ear &mdash; listening for first and second crack rather than trusting a timer alone. Every batch rests 48 hours before it's bagged, so the coffee has time to settle before it meets water.</p>
+        <ul class="beans-facts">
+          <li><strong>Sourcing:</strong> Direct trade with three family farms, re-negotiated every season.</li>
+          <li><strong>Roast:</strong> Small ten-kilo batches, roasted to order, never pre-ground.</li>
+          <li><strong>Packaging:</strong> Compostable bags with one-way valves; burlap sacks returned to the importer.</li>
+          <li><strong>Giving back:</strong> 1% of every sale funds reforestation projects in our growing regions.</li>
+        </ul>
+      </div>
+      <figure class="beans-photo">
+        <img src="https://images.unsplash.com/photo-1741994042855-48baa6a524b6?auto=format&fit=crop&w=1000&q=80"
+             alt="Freshly roasted coffee beans tumbling inside a commercial drum roaster, glossy and dark brown"
+             loading="lazy">
+        <figcaption>Second crack, right on schedule.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery" aria-labelledby="gallery-heading">
+    <div class="wrap">
+      <p class="eyebrow center">A peek inside</p>
+      <h2 id="gallery-heading">Gallery</h2>
+      <p class="section-sub">The space, the drinks, and the roast &mdash; click any photo for a closer look.</p>
+
+      <ul class="gallery-grid" data-gallery>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1743356629215-abb470447e71?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1743356629215-abb470447e71?auto=format&fit=crop&w=600&q=80"
+                 alt="Freshly roasted coffee beans piled in a small rustic wooden bowl" loading="lazy">
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1778142375628-73010ebde16a?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1778142375628-73010ebde16a?auto=format&fit=crop&w=600&q=80"
+                 alt="A cappuccino in a white cup with a heart shape drawn in the foam" loading="lazy">
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1756158449200-678a8de156ac?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1756158449200-678a8de156ac?auto=format&fit=crop&w=600&q=80"
+                 alt="Modern café interior with framed artwork on the wall and rows of seating" loading="lazy">
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1768608082926-68f1811cfd1a?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1768608082926-68f1811cfd1a?auto=format&fit=crop&w=600&q=80"
+                 alt="Café interior showing glass pastry display cases beside a row of seating" loading="lazy">
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1766250343186-847200b11032?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1766250343186-847200b11032?auto=format&fit=crop&w=600&q=80"
+                 alt="Barista pulling a shot of espresso on a commercial espresso machine" loading="lazy">
+          </button>
+        </li>
+        <li>
+          <button type="button" class="gallery-item" data-full="https://images.unsplash.com/photo-1741265805852-32186a6d0dd3?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1741265805852-32186a6d0dd3?auto=format&fit=crop&w=600&q=80"
+                 alt="Wide view of the café's cozy seating area with wooden chairs and warm pendant lighting" loading="lazy">
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <button type="button" class="lightbox-btn lightbox-close" data-lightbox-close aria-label="Close photo viewer">&times;</button>
+      <button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&#8249;</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- ROAST CLUB / LOYALTY -->
+  <section class="section section-alt" id="roast-club" aria-labelledby="roast-club-heading">
+    <div class="wrap roast-club-grid">
+      <div>
+        <p class="eyebrow">Keep the bag full</p>
+        <h2 id="roast-club-heading">Join the Roast Club</h2>
+        <p>Never run out again. Pick a bean, pick a frequency, and we'll roast a fresh bag just before it ships &mdash; it reaches you a day or two off the roaster, not a month.</p>
+        <ul class="roast-club-perks">
+          <li>Weekly, every-other-week, or monthly &mdash; change or pause anytime.</li>
+          <li>10% off every bag, always.</li>
+          <li>Free shipping on every subscription order.</li>
+          <li>First access to limited micro-lots before we list them in the café.</li>
+        </ul>
+        <a class="btn btn-primary" href="#order">Start a Subscription</a>
+      </div>
+      <div class="loyalty-card" aria-hidden="false">
+        <p class="eyebrow">Also in café</p>
+        <h3 class="script loyalty-title">The Punch Card</h3>
+        <p>Buy nine drinks in-house, and the tenth is on us. Ask your barista for a card, or we'll keep count under your name.</p>
+        <div class="punch-row" role="img" aria-label="Loyalty punch card showing 6 of 9 stamps filled, one more free drink until the tenth is free">
+          <span class="punch filled"></span><span class="punch filled"></span><span class="punch filled"></span>
+          <span class="punch filled"></span><span class="punch filled"></span><span class="punch filled"></span>
+          <span class="punch"></span><span class="punch"></span><span class="punch free">10</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER AHEAD -->
+  <section class="section" id="order" aria-labelledby="order-heading">
+    <div class="wrap order-wrap">
+      <p class="eyebrow center">Skip the line</p>
+      <h2 id="order-heading">Order Ahead</h2>
+      <p class="section-sub">Tell us what you'd like and when you'll grab it &mdash; we'll have it waiting at the counter.</p>
+
+      <form class="order-form" id="orderForm" novalidate>
+        <div class="form-row">
+          <label for="orderName">Name</label>
+          <input type="text" id="orderName" name="name" autocomplete="name" required aria-describedby="err-name">
+          <p class="field-error" id="err-name" role="alert"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="orderDrink">Drink</label>
+          <select id="orderDrink" name="drink" required aria-describedby="err-drink">
+            <option value="">Choose a drink&hellip;</option>
+            <option>Drip Coffee</option>
+            <option>Pour Over</option>
+            <option>Espresso</option>
+            <option>Cappuccino</option>
+            <option>Latte</option>
+            <option>Cortado</option>
+            <option>Cold Brew</option>
+            <option>Mocha</option>
+          </select>
+          <p class="field-error" id="err-drink" role="alert"></p>
+        </div>
+
+        <div class="form-row">
+          <span class="fieldset-label" id="size-label">Size</span>
+          <div class="radio-group" role="radiogroup" aria-labelledby="size-label" aria-describedby="err-size">
+            <label class="radio-pill"><input type="radio" name="size" value="Small" required> Small</label>
+            <label class="radio-pill"><input type="radio" name="size" value="Medium" required> Medium</label>
+            <label class="radio-pill"><input type="radio" name="size" value="Large" required> Large</label>
+          </div>
+          <p class="field-error" id="err-size" role="alert"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="orderTime">Pickup time</label>
+          <input type="time" id="orderTime" name="pickupTime" required aria-describedby="err-time">
+          <p class="field-error" id="err-time" role="alert"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="orderNotes">Notes <span class="optional">(optional)</span></label>
+          <textarea id="orderNotes" name="notes" rows="2" placeholder="Oat milk, extra hot, that sort of thing"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Place Order</button>
+        <p class="form-note">This is a demo form &mdash; no order is actually sent, and nothing is charged.</p>
+      </form>
+
+      <div class="order-success" id="orderSuccess" hidden tabindex="-1">
+        <div class="order-success-badge" aria-hidden="true">&#10003;</div>
+        <h3>Order placed!</h3>
+        <p id="orderSummary"></p>
+        <p class="form-note">This is a mock confirmation for demo purposes only &mdash; no real order was placed.</p>
+        <button type="button" class="btn btn-ghost" id="orderAgainBtn">Place Another Order</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION & HOURS -->
+  <section class="section section-alt" id="visit" aria-labelledby="visit-heading">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="eyebrow">Come sit with us</p>
+        <h2 id="visit-heading">Location &amp; Hours</h2>
+        <address>
+          214 Mill Street<br>
+          Riverside District<br>
+          Portland, OR 97201
+        </address>
+        <p><strong>Phone:</strong> (555) 019-2847<br>
+        <strong>Email:</strong> hello@emberroasting.example</p>
+      </div>
+      <div class="hours-card">
+        <h3>Hours</h3>
+        <dl class="hours-list">
+          <div><dt>Monday &ndash; Friday</dt><dd>7:00am &ndash; 6:00pm</dd></div>
+          <div><dt>Saturday</dt><dd>8:00am &ndash; 5:00pm</dd></div>
+          <div><dt>Sunday</dt><dd>8:00am &ndash; 3:00pm</dd></div>
+        </dl>
+        <p class="hours-note">Roastery tours by appointment, Tuesday &amp; Thursday mornings.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span class="brand-text">Ember Roasting Co.</span>
+      <p>Small-batch coffee, roasted weekly in Portland, OR.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Find Us</h4>
+      <p>214 Mill Street<br>Riverside District<br>Portland, OR 97201</p>
+    </div>
+    <div class="footer-links">
+      <h4>Contact</h4>
+      <p>hello@emberroasting.example<br>(555) 019-2847</p>
+    </div>
+    <div class="footer-links">
+      <h4>Follow</h4>
+      <p>
+        <a href="#top">Instagram</a><br>
+        <a href="#top">Facebook</a>
+      </p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 Ember Roasting Co. This is a demo website built for portfolio purposes &mdash; all contact details are placeholders.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

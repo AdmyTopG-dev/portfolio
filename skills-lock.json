@@ -1,6 +1,12 @@
 {
   "version": 2,
   "skills": {
+    "security-audit": {
+      "source": "catlog22/Claude-Code-Workflow",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/security-audit/SKILL.md",
+      "computedHash": "92f2c1387d0937791acc9d019a798f0dc2a5038237e5b530a6ef9a23164bdfa6"
+    },
     "ui-ux-pro-max": {
       "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github",

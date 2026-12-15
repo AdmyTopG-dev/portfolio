@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linden House: Boutique Guesthouse</title>
+<meta name="description" content="Linden House is a nine-room boutique guesthouse: quiet rooms, a garden terrace, and a kitchen that opens early. Demo site for portfolio purposes.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Linden House, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="30" height="30" focusable="false">
+          <path d="M24 4 C14 14 8 22 8 30a16 16 0 0 0 32 0c0-8-6-16-16-26Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M24 44V22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">Linden House</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="sr-only">Menu</span>
+    </button>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <ul>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#amenities">Amenities</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a class="nav-cta" href="#book">Check availability</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Welcome">
+    <img
+      class="hero-img"
+      src="https://images.unsplash.com/photo-1725419755093-1257a0289395?auto=format&fit=crop&w=2000&q=80"
+      alt="Warm, ivy-trimmed facade of a small boutique hotel with window boxes overflowing with flowers, photographed at dusk"
+      loading="eager">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">A nine-room guesthouse</p>
+      <h1>A quiet corner,<br>beautifully kept.</h1>
+      <p class="hero-lede">Linden House sits two streets back from the harbor: warm rooms, a slow breakfast, and a terrace that catches the last of the light.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#book">Check availability</a>
+        <a class="btn btn-ghost" href="#rooms">View rooms</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROOMS -->
+  <section class="section" id="rooms" aria-labelledby="rooms-heading">
+    <div class="section-inner">
+      <p class="eyebrow">Stay</p>
+      <h2 id="rooms-heading">Four rooms, each its own mood</h2>
+      <p class="section-lede">Every room is different on purpose. Pick the one that matches your trip, then build your stay below.</p>
+
+      <div class="room-grid">
+
+        <article class="room-card" data-room="courtyard">
+          <div class="room-photo">
+            <img
+              src="https://images.unsplash.com/photo-1702255489644-392758161f1f?auto=format&fit=crop&w=1200&q=80"
+              alt="Bright hotel room with a neatly made bed, an armchair, and a tall window looking onto a courtyard"
+              loading="lazy" width="1200" height="800">
+          </div>
+          <div class="room-body">
+            <div class="room-head">
+              <h3>Courtyard Room</h3>
+              <p class="room-price"><span>$185</span> / night</p>
+            </div>
+            <ul class="room-amenities">
+              <li>Queen bed</li>
+              <li>Courtyard view</li>
+              <li>Rain shower</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <button class="btn btn-outline room-select-btn" type="button" data-room="courtyard">Select &amp; book</button>
+          </div>
+        </article>
+
+        <article class="room-card" data-room="garden-twin">
+          <div class="room-photo">
+            <img
+              src="https://images.unsplash.com/photo-1680210851458-b7dc5685e06e?auto=format&fit=crop&w=1200&q=80"
+              alt="Hotel room with two queen beds and a small sofa, dressed in warm neutral linens"
+              loading="lazy" width="1200" height="800">
+          </div>
+          <div class="room-body">
+            <div class="room-head">
+              <h3>Garden Twin</h3>
+              <p class="room-price"><span>$205</span> / night</p>
+            </div>
+            <ul class="room-amenities">
+              <li>Two queen beds</li>
+              <li>Garden view</li>
+              <li>Sitting area</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <button class="btn btn-outline room-select-btn" type="button" data-room="garden-twin">Select &amp; book</button>
+          </div>
+        </article>
+
+        <article class="room-card" data-room="loft-suite">
+          <div class="room-photo">
+            <img
+              src="https://images.unsplash.com/photo-1559599238-308793637427?auto=format&fit=crop&w=1200&q=80"
+              alt="Tufted white upholstered bed set beneath a tall window with soft natural light"
+              loading="lazy" width="1200" height="800">
+          </div>
+          <div class="room-body">
+            <div class="room-head">
+              <h3>Loft Suite</h3>
+              <p class="room-price"><span>$265</span> / night</p>
+            </div>
+            <ul class="room-amenities">
+              <li>King bed</li>
+              <li>Reading nook</li>
+              <li>Soaking tub</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <button class="btn btn-outline room-select-btn" type="button" data-room="loft-suite">Select &amp; book</button>
+          </div>
+        </article>
+
+        <article class="room-card" data-room="terrace-suite">
+          <div class="room-photo">
+            <img
+              src="https://images.unsplash.com/photo-1743213993220-f222e90b8e62?auto=format&fit=crop&w=1200&q=80"
+              alt="Romantic four-poster bed in a sunlit penthouse-style room"
+              loading="lazy" width="1200" height="800">
+          </div>
+          <div class="room-body">
+            <div class="room-head">
+              <h3>Terrace Suite</h3>
+              <p class="room-price"><span>$340</span> / night</p>
+            </div>
+            <ul class="room-amenities">
+              <li>King four-poster bed</li>
+              <li>Private terrace</li>
+              <li>Fireplace</li>
+              <li>Free Wi-Fi</li>
+            </ul>
+            <button class="btn btn-outline room-select-btn" type="button" data-room="terrace-suite">Select &amp; book</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-muted" id="gallery" aria-labelledby="gallery-heading">
+    <div class="section-inner">
+      <p class="eyebrow">Look around</p>
+      <h2 id="gallery-heading">Gallery</h2>
+      <p class="section-lede">A few corners of the house. Select any photo to see it larger.</p>
+
+      <ul class="gallery-grid" id="galleryGrid">
+        <li>
+          <button class="gallery-item" type="button" data-index="0">
+            <img src="https://images.unsplash.com/photo-1759038086403-c607d67bb245?auto=format&fit=crop&w=900&q=80"
+                 alt="Hotel lobby with curved wooden walls and warm ambient lighting" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="1">
+            <img src="https://images.unsplash.com/photo-1758448500688-3ababa93fd67?auto=format&fit=crop&w=900&q=80"
+                 alt="Reception area with a marble desk and large potted plants" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="2">
+            <img src="https://images.unsplash.com/photo-1646974400439-8472d58bb19e?auto=format&fit=crop&w=900&q=80"
+                 alt="Bathroom with a deep freestanding bathtub positioned beside a large window" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="3">
+            <img src="https://images.unsplash.com/photo-1746333578342-3e661512a14d?auto=format&fit=crop&w=900&q=80"
+                 alt="Lounge chairs arranged beside an outdoor pool on a sunny afternoon" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="4">
+            <img src="https://images.unsplash.com/photo-1570215171609-a54fb21cb7c1?auto=format&fit=crop&w=900&q=80"
+                 alt="Breakfast tray with pastries and coffee served at the house" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="5">
+            <img src="https://images.unsplash.com/photo-1582582621959-48d27397dc69?auto=format&fit=crop&w=900&q=80"
+                 alt="Crisp white bed linens and layered pillows in a quiet suite" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+        <li>
+          <button class="gallery-item" type="button" data-index="6">
+            <img src="https://images.unsplash.com/photo-1754688514736-4824adebd411?auto=format&fit=crop&w=900&q=80"
+                 alt="Two-story countryside guesthouse with flower-decorated balconies beside a small pool" loading="lazy" width="900" height="700">
+          </button>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- AMENITIES -->
+  <section class="section" id="amenities" aria-labelledby="amenities-heading">
+    <div class="section-inner">
+      <p class="eyebrow">Included</p>
+      <h2 id="amenities-heading">Amenities</h2>
+
+      <ul class="amenity-grid">
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 18.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm0-4.2c1.9 0 3.6.7 4.9 2l-1.6 1.6a4.5 4.5 0 0 0-6.6 0l-1.6-1.6c1.3-1.3 3-2 4.9-2Zm0-4.3a10 10 0 0 1 7.4 3.2l-1.6 1.6a7.7 7.7 0 0 0-11.6 0L4.6 13.2A10 10 0 0 1 12 10Zm0-4.3c4.1 0 7.9 1.7 10.6 4.5l-1.6 1.6a13 13 0 0 0-18 0L1.4 10.2C4.1 7.4 7.9 5.7 12 5.7Z"/></svg>
+          <h3>Free Wi-Fi</h3>
+          <p>Fast, included in every room and across the garden.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M4 10h15a3 3 0 0 1 3 3 5 5 0 0 1-5 5H8a5 5 0 0 1-5-5v-3Zm0-4h12v2H4V6Zm2 14h10v2H6v-2Z"/></svg>
+          <h3>Breakfast</h3>
+          <p>A slow, seasonal breakfast served 7–10am in the courtyard.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2c2.5 2.7 4 5.6 4 8a4 4 0 0 1-8 0c0-2.4 1.5-5.3 4-8Zm-6.5 9.5c.9 1.4 1.5 2.9 1.5 4.3a5 5 0 0 1-10 0c0-.7.1-1.3.3-2a3.5 3.5 0 0 0 3.2 2 3.5 3.5 0 0 0 3.5-3.5c0-.3 0-.5-.1-.8h1.6Zm13 0h1.6c-.1.3-.1.5-.1.8a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 0 3.2-2c.2.7.3 1.3.3 2a5 5 0 0 1-10 0c0-1.4.6-2.9 1.5-4.3Z"/></svg>
+          <h3>Spa &amp; sauna</h3>
+          <p>A small cedar sauna and two treatment rooms, by appointment.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M3 15h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Zm1-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v1H4v-1Zm3-7a2 2 0 1 1 4 0v2H7V6Z"/></svg>
+          <h3>Garden pool</h3>
+          <p>Unheated, open-air, surrounded by old olive trees.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M6 2h12l-1 11H7L6 2Zm1.4 13h9.2l.4 2H7l.4-2ZM5 22l1-5h12l1 5H5Z"/></svg>
+          <h3>Evening bar</h3>
+          <p>Local wine and a short cocktail list, poured until 11pm.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M5 11h3v10H5V11Zm11-7h3v17h-3V4Zm-5.5 4h3v13h-3V8Z"/></svg>
+          <h3>Concierge</h3>
+          <p>Reservations, tickets, and local recommendations, on request.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a5 5 0 0 1 5 5c0 3-2 5-5 9-3-4-5-6-5-9a5 5 0 0 1 5-5Zm0 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg>
+          <h3>Pet friendly</h3>
+          <p>Well-behaved dogs welcome in ground-floor rooms, no extra fee.</p>
+        </li>
+        <li class="amenity">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M5 11l2-5a2 2 0 0 1 2-1h6a2 2 0 0 1 2 1l2 5v8a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-8Zm2.5 2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Zm9 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3ZM7.8 10h8.4l-1.2-3H9l-1.2 3Z"/></svg>
+          <h3>Private parking</h3>
+          <p>Six gated spaces, first come first served.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section section-muted" id="reviews" aria-labelledby="reviews-heading">
+    <div class="section-inner">
+      <p class="eyebrow">Guests say</p>
+      <h2 id="reviews-heading">From people who stayed</h2>
+
+      <ul class="review-grid">
+        <li class="review-card">
+          <p class="review-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+          <p class="review-quote">&ldquo;We came for two nights and stretched it to four. The Courtyard Room was quiet, the breakfast was the best part of the morning, and nobody rushed us out at checkout.&rdquo;</p>
+          <p class="review-byline">Marta K., Kraków</p>
+        </li>
+        <li class="review-card">
+          <p class="review-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+          <p class="review-quote">&ldquo;Small, well-run, and the kind of place that remembers your name by day two. The Terrace Suite's fireplace made a February trip feel like a good idea.&rdquo;</p>
+          <p class="review-byline">Owen R., Bristol</p>
+        </li>
+        <li class="review-card">
+          <p class="review-stars" aria-label="Rated 4 out of 5 stars">★★★★☆</p>
+          <p class="review-quote">&ldquo;Walkable to everything, genuinely peaceful at night. The pool is cold, in a good way. Would book the Loft Suite again without thinking twice.&rdquo;</p>
+          <p class="review-byline">Priya N., Toronto</p>
+        </li>
+        <li class="review-card">
+          <p class="review-stars" aria-label="Rated 5 out of 5 stars">★★★★★</p>
+          <p class="review-quote">&ldquo;Brought our dog, no fuss made about it. The staff pointed us to a market we'd never have found ourselves. Already planning the next visit.&rdquo;</p>
+          <p class="review-byline">Jonas &amp; Elin, Malmö</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section" id="book" aria-labelledby="book-heading">
+    <div class="section-inner section-inner-narrow">
+      <p class="eyebrow">Reserve</p>
+      <h2 id="book-heading">Check availability</h2>
+      <p class="section-lede">This is a request, not an instant booking. We confirm every stay by hand within a day.</p>
+
+      <div class="booking-widget">
+
+        <form id="bookingForm" novalidate>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="checkin">Check-in</label>
+              <input type="date" id="checkin" name="checkin" required>
+              <p class="field-error" id="checkin-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="checkout">Check-out</label>
+              <input type="date" id="checkout" name="checkout" required>
+              <p class="field-error" id="checkout-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+              </select>
+              <p class="field-error" id="guests-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="roomType">Room</label>
+              <select id="roomType" name="roomType" required>
+                <option value="courtyard" data-price="185" data-max="2">Courtyard Room: $185/night (sleeps 2)</option>
+                <option value="garden-twin" data-price="205" data-max="4">Garden Twin: $205/night (sleeps 4)</option>
+                <option value="loft-suite" data-price="265" data-max="2">Loft Suite: $265/night (sleeps 2)</option>
+                <option value="terrace-suite" data-price="340" data-max="3">Terrace Suite: $340/night (sleeps 3)</option>
+              </select>
+              <p class="field-error" id="roomType-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="guestName">Name</label>
+            <input type="text" id="guestName" name="guestName" autocomplete="name" required>
+            <p class="field-error" id="guestName-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="guestEmail">Email</label>
+            <input type="email" id="guestEmail" name="guestEmail" autocomplete="email" required>
+            <p class="field-error" id="guestEmail-error" role="alert"></p>
+          </div>
+
+          <div class="price-summary" id="priceSummary" aria-live="polite">
+            <div class="price-row">
+              <span id="priceNightsLabel">Select your dates</span>
+              <span id="priceNightsValue">—</span>
+            </div>
+            <div class="price-row price-row-muted">
+              <span>Service &amp; cleaning</span>
+              <span id="priceFeeValue">$45</span>
+            </div>
+            <div class="price-row price-row-total">
+              <span>Total</span>
+              <span id="priceTotalValue">$0</span>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">Request this stay</button>
+          <p class="booking-disclaimer">No payment is taken now. This demo form does not send any data anywhere.</p>
+        </form>
+
+        <div class="booking-success" id="bookingSuccess" hidden tabindex="-1">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="40" height="40"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.2 14.4-4.2-4.2 1.4-1.4 2.8 2.8 5.8-5.8 1.4 1.4-7.2 7.2Z"/></svg>
+          <h3>Booking request received</h3>
+          <p id="bookingSummaryText"></p>
+          <button class="btn btn-outline" type="button" id="bookingReset">Make another request</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="section section-muted" id="location" aria-labelledby="location-heading">
+    <div class="section-inner">
+      <p class="eyebrow">Find us</p>
+      <h2 id="location-heading">Location</h2>
+
+      <div class="location-grid">
+        <div class="map-placeholder" role="img" aria-label="Stylized map showing Linden House on Rue des Tilleuls, two streets from the harbor">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" focusable="false">
+            <rect width="400" height="300" fill="var(--color-map-bg)"/>
+            <path d="M0 60 H400 M0 140 H400 M0 220 H400" stroke="var(--color-map-line)" stroke-width="3"/>
+            <path d="M70 0 V300 M190 0 V300 M310 0 V300" stroke="var(--color-map-line)" stroke-width="3"/>
+            <path d="M0 180 C120 150 260 210 400 170" stroke="var(--color-map-accent)" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="190" cy="140" r="9" fill="var(--color-map-pin)"/>
+            <path d="M190 112 a28 28 0 1 1 -0.1 0 Z" fill="none" stroke="var(--color-map-pin)" stroke-width="3"/>
+          </svg>
+          <span class="map-pin-label">Linden House</span>
+        </div>
+
+        <div class="location-details">
+          <h3>Rue des Tilleuls 14</h3>
+          <p>Two streets back from the harbor, a seven-minute walk from the old town market square.</p>
+          <ul class="location-list">
+            <li>12 minutes on foot from the train station</li>
+            <li>Private parking on request</li>
+            <li>Airport transfer arranged by concierge</li>
+          </ul>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Rue+des+Tilleuls+14" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="26" height="26" focusable="false">
+          <path d="M24 4 C14 14 8 22 8 30a16 16 0 0 0 32 0c0-8-6-16-16-26Z" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <path d="M24 44V22" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>Linden House</span>
+      <p>Rue des Tilleuls 14, 4000 Harborview</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer">
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#book">Check availability</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:stay@lindenhouse-demo.example">stay@lindenhouse-demo.example</a></li>
+          <li><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul class="footer-social">
+          <li><a href="#top" aria-label="Linden House on Instagram (placeholder link)">Instagram</a></li>
+          <li><a href="#top" aria-label="Linden House on Facebook (placeholder link)">Facebook</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Linden House. Demo site for portfolio purposes, not a real business.</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close photo viewer">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo">&#8249;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Next photo">&#8250;</button>
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

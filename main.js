@@ -4,7 +4,7 @@
   /* ───── Контакты: меняются только здесь (ник без @ и без ссылки) ───── */
   const CONTACTS = {
     telegram: '@m1shutkaaa',
-    instagram: '@admy_tg',
+    instagram: '@admy_automates',
     email: 'mihailkzmn@gmail.com',
     github: 'AdmyTopG-dev',
   };

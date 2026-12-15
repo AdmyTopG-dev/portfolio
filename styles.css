@@ -220,6 +220,29 @@ html:not(.js) .flow-fill { transform: none; }
   .flow-line { left: 21px; top: 22px; }
 }
 
+/* ───── Демо-сайты ───── */
+.demos-sub { max-width: 42rem; margin-top: 1.1rem; color: var(--muted); font-size: clamp(1rem, .95rem + .3vw, 1.1rem); }
+.demos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: clamp(32px, 5vw, 56px); }
+@media (min-width: 640px) { .demos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .demos { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.demo {
+  position: relative; isolation: isolate; display: block; aspect-ratio: 1 / 1;
+  overflow: hidden; border: 1px solid var(--line); border-radius: 18px; text-decoration: none;
+}
+.demo-img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  filter: saturate(.6) brightness(.46); transition: transform .6s var(--ease), filter .6s;
+}
+.demo:hover .demo-img, .demo:focus-visible .demo-img { transform: scale(1.06); filter: saturate(.75) brightness(.56); }
+.demo-ov {
+  position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: .25rem;
+  padding: 16px; background: linear-gradient(180deg, rgba(2, 5, 4, .35) 0%, rgba(2, 5, 4, .25) 30%, rgba(2, 5, 4, .78) 68%, rgba(2, 5, 4, .97) 100%);
+}
+.demo-arrow { position: absolute; z-index: 2; top: 14px; right: 14px; width: 16px; height: 16px; color: #fff; opacity: .85; transition: transform .5s var(--ease), color .3s; }
+.demo:hover .demo-arrow, .demo:focus-visible .demo-arrow { transform: translate(3px, -3px); color: var(--neon); }
+.demo-tag { font: 600 .7rem/1 var(--fm); text-transform: uppercase; letter-spacing: .06em; color: var(--mint); }
+.demo-name { font: 600 .95rem/1.25 var(--fd); color: #fff; }
+
 /* ───── Сейчас ───── */
 .now-panel { position: relative; display: grid; gap: clamp(28px, 4vw, 64px); padding: clamp(26px, 4.5vw, 64px); overflow: hidden; border: 1px solid var(--line2); border-radius: 26px; background: radial-gradient(90% 120% at 100% 0%, rgba(13, 74, 45, .55), transparent 62%), var(--panel); }
 @media (min-width: 900px) { .now-panel { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; } }
