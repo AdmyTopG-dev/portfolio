@@ -105,7 +105,7 @@
       try {
         const res = await fetch('https://n8n.inpoland.biz/webhook/website-lead', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers: { 'Content-Type': 'application/json', 'x-lead-token': 'e9234bd635aaccc0c4b07bff13796225' },
           body: JSON.stringify(data),
         });
         if (!res.ok) throw new Error('bad status');
