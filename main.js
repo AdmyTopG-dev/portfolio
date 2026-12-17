@@ -78,6 +78,51 @@
     try { localStorage.setItem('lang', b.dataset.lang); } catch {}
   });
 
+  /* ───── Форма заявки ───── */
+  const leadForm = $('#leadForm');
+  if (leadForm) {
+    const t = key => (dict[root.lang] && dict[root.lang][key]) || dict.ru[key] || key;
+    const chips = $$('.lead-chip', leadForm);
+    for (const chip of chips) chip.addEventListener('click', () => {
+      for (const c of chips) c.classList.remove('is-active');
+      chip.classList.add('is-active');
+      leadForm.elements.service.value = chip.dataset.value;
+    });
+    const status = $('.lead-status', leadForm);
+    const submitBtn = $('.lead-submit', leadForm);
+    leadForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      const data = {
+        name: leadForm.elements.name.value.trim(),
+        contact: leadForm.elements.contact.value.trim(),
+        service: leadForm.elements.service.value,
+        description: leadForm.elements.description.value.trim(),
+      };
+      if (!data.name || !data.contact || !data.description) return;
+      submitBtn.disabled = true;
+      status.classList.remove('is-error');
+      status.textContent = t('lead.sending');
+      try {
+        const res = await fetch('https://n8n.inpoland.biz/webhook/website-lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+        });
+        if (!res.ok) throw new Error('bad status');
+        status.textContent = t('lead.ok');
+        leadForm.reset();
+        for (const c of chips) c.classList.remove('is-active');
+        chips[0].classList.add('is-active');
+        leadForm.elements.service.value = chips[0].dataset.value;
+      } catch {
+        status.classList.add('is-error');
+        status.textContent = t('lead.err');
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
+
   /* ───── Появление блоков при прокрутке ───── */
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(es => {

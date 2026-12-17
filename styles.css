@@ -278,6 +278,39 @@ html:not(.js) .flow-fill { transform: none; }
   .c-arrow { top: 20px; right: 18px; }
 }
 
+.lead-form {
+  max-width: 40rem; margin-top: clamp(40px, 6vw, 64px);
+  padding: clamp(22px, 3vw, 32px); border: 1px solid var(--line); border-radius: 18px;
+  background: var(--panel);
+}
+.lead-form .eyebrow { margin-bottom: .5rem; }
+.lead-sub { color: var(--muted); font-size: .95rem; margin-bottom: 1.5rem; }
+.lead-row { display: grid; gap: 14px; margin-bottom: 14px; }
+@media (min-width: 560px) { .lead-row { grid-template-columns: 1fr 1fr; } }
+.lead-field { display: block; margin-bottom: 14px; }
+.lead-field > span { display: block; margin-bottom: .5rem; font: 500 .85rem var(--fb); color: var(--muted); }
+.lead-field input[type="text"], .lead-field textarea {
+  width: 100%; padding: .85rem 1rem; border-radius: 11px;
+  border: 1px solid var(--line2); background: rgba(2, 5, 4, .55); color: var(--text);
+  font: 400 .95rem var(--fb); resize: vertical;
+  transition: border-color .25s, box-shadow .25s;
+}
+.lead-field input[type="text"]:focus, .lead-field textarea:focus {
+  outline: none; border-color: var(--neon); box-shadow: 0 0 0 3px rgba(var(--rgb), .15);
+}
+.lead-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lead-chip {
+  padding: .55rem 1.1rem; border-radius: 999px; border: 1px solid var(--line2);
+  background: transparent; color: var(--muted); font: 500 .88rem var(--fb);
+  cursor: pointer; transition: border-color .25s, color .25s, background .25s;
+}
+.lead-chip:hover { color: var(--text); border-color: var(--neon); }
+.lead-chip.is-active { color: #02110a; background: var(--neon); border-color: var(--neon); }
+.lead-submit { width: 100%; margin-top: 4px; border: none; cursor: pointer; }
+.lead-submit:disabled { opacity: .6; cursor: default; }
+.lead-status { min-height: 1.3em; margin-top: 1rem; font-size: .88rem; color: var(--mint); }
+.lead-status.is-error { color: #ff8a80; }
+
 /* ───── Подвал ───── */
 .ftr { border-top: 1px solid var(--line); padding: 14px 0; font: 400 .8rem var(--fm); color: var(--dim); }
 .ftr-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }

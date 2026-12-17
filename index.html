@@ -289,6 +289,43 @@
           <span class="c-name">GitHub</span><span class="c-handle" data-handle>@username</span><span class="c-hint" data-i18n="contact.gh.hint">Код и проекты</span>
         </a></li>
       </ul>
+
+      <form class="lead-form rv" style="--i:4" id="leadForm" novalidate>
+        <p class="eyebrow"><span data-i18n="lead.eyebrow">Или оставьте заявку</span></p>
+        <p class="lead-sub" data-i18n="lead.sub">Отвечу лично, обычно в течение дня.</p>
+
+        <div class="lead-row">
+          <label class="lead-field">
+            <span data-i18n="lead.name">Имя</span>
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label class="lead-field">
+            <span data-i18n="lead.contact">Телефон, Telegram или email</span>
+            <input type="text" name="contact" required autocomplete="tel">
+          </label>
+        </div>
+
+        <div class="lead-field">
+          <span data-i18n="lead.service">Какая услуга интересует?</span>
+          <div class="lead-chips" role="radiogroup">
+            <button type="button" class="lead-chip is-active" data-value="Сайт" data-i18n="lead.svc.site">Сайт</button>
+            <button type="button" class="lead-chip" data-value="Автоматизация" data-i18n="lead.svc.auto">Автоматизация</button>
+            <button type="button" class="lead-chip" data-value="Другое" data-i18n="lead.svc.other">Другое</button>
+          </div>
+          <input type="hidden" name="service" value="Сайт">
+        </div>
+
+        <label class="lead-field">
+          <span data-i18n="lead.desc">Что нужно сделать?</span>
+          <textarea name="description" rows="3" required></textarea>
+        </label>
+
+        <button type="submit" class="btn lead-submit"><span data-i18n="lead.submit">Отправить заявку</span></button>
+        <p class="lead-status" aria-live="polite"></p>
+        <span hidden data-i18n="lead.sending">Отправка…</span>
+        <span hidden data-i18n="lead.ok">Спасибо! Заявка отправлена — я скоро отвечу.</span>
+        <span hidden data-i18n="lead.err">Что-то пошло не так. Попробуйте ещё раз или напишите мне напрямую в Telegram.</span>
+      </form>
     </div>
   </section>
 
